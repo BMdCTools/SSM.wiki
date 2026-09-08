@@ -72,7 +72,7 @@ University of Campinas, Neuroimaging Laboratory<br>
 Example images:<br>
 
 <p align="center">
-  <img width="400" height="500" alt="S²M graphical user interface (GUI)" src="https://github.com/user-attachments/assets/f626fa54-33e4-44ad-90cf-dff1c7fd2f2c" />
+  <img width="500" height="620" alt="S²M graphical user interface (GUI)" src="https://github.com/user-attachments/assets/f626fa54-33e4-44ad-90cf-dff1c7fd2f2c" />
  <br>
   <em><b>Figure 1:</b> S²M graphical user interface (GUI).</em>
 </p>
