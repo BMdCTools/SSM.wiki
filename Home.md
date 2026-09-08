@@ -72,25 +72,25 @@ University of Campinas, Neuroimaging Laboratory<br>
 Example images:<br>
 
 <p align="center">
-  <img width="400" height="600" alt="S²M graphical user interface (GUI)" src="https://github.com/user-attachments/assets/f626fa54-33e4-44ad-90cf-dff1c7fd2f2c" />
+  <img width="400" height="540" alt="S²M graphical user interface (GUI)" src="https://github.com/user-attachments/assets/f626fa54-33e4-44ad-90cf-dff1c7fd2f2c" />
  <br>
   <em><b>Figure 1:</b> S²M graphical user interface (GUI).</em>
 </p>
 
 <p align="center">
-  <img width="1200" height="500" alt="Example resut for focal cortical dysplasia (blue maps: drawn ROI; hot-scaled map: S²M result)" src="https://github.com/user-attachments/assets/ff6d6254-de1f-4cc4-8153-b31c44873a61" />
+  <img width="1200" height="550" alt="Example resut for focal cortical dysplasia (blue maps: drawn ROI; hot-scaled map: S²M result)" src="https://github.com/user-attachments/assets/ff6d6254-de1f-4cc4-8153-b31c44873a61" />
   <br>
   <em><b>Figure 2:</b> Example resut for focal cortical dysplasia (blue maps: drawn ROI; hot-scaled map: S²M FCD result).</em>
 </p>
 
 <p align="center">
-  <img width="1344" height="570" alt="Example resut for Grey Matter Atrophy Study on patient with left mesia temporal lobe epilepsy (hot-scaled map: S²M individual atrophy map)" src="https://github.com/user-attachments/assets/345c3d9f-7292-4230-a3a9-115a0c2a9e19" />
+  <img width="1344" height="520" alt="Example resut for Grey Matter Atrophy Study on patient with left mesia temporal lobe epilepsy (hot-scaled map: S²M individual atrophy map)" src="https://github.com/user-attachments/assets/345c3d9f-7292-4230-a3a9-115a0c2a9e19" />
   <br>
   <em><b>Figure 3:</b> Example resut for Grey Matter Atrophy Study on patient with left mesial temporal lobe epilepsy (hot-scaled map: S²M individual atrophy map).</em>
 </p>
 
 <p align="center">
-  <img width="900" height="630" alt="Example of control quality plots." src="https://github.com/user-attachments/assets/e85cf34d-240a-4d20-bbac-a7f6305cbcac" />
+  <img width="900" height="570" alt="Example of control quality plots." src="https://github.com/user-attachments/assets/e85cf34d-240a-4d20-bbac-a7f6305cbcac" />
   <br>
   <em><b>Figure 4:</b> Example of control quality plots.: Top-left, images intercorrelation and outlier detection; Top-Right, Bland-Altman plot for pre-harmonization data; Bottom-left, Bland-Altman plot for post-harmonization data; Bottom-Right, pre and post harmonization batches histograms (mean and individual);</em>
 </p>
@@ -102,7 +102,7 @@ Example images:<br>
 </p>
 
 <p align="center">
-  <img width="600" height="700" alt="Example of automated generated individual result report." src="https://github.com/user-attachments/assets/f78e5f8b-35de-4a77-b2a1-55bbac6532dc" />
+  <img width="600" height="630" alt="Example of automated generated individual result report." src="https://github.com/user-attachments/assets/f78e5f8b-35de-4a77-b2a1-55bbac6532dc" />
   <br>
   <em><b>Figure 6:</b> Example of automated generated individual result anatomical report (Page 1);</em>
 </p>
@@ -114,11 +114,11 @@ Example images:<br>
 </p>
 
 <p align="center">
-  <img width="600" height="700" alt="Example of automated generated individual result report." src="https://github.com/user-attachments/assets/91ca768a-42e9-43e6-ac2e-12f2d45c1dfb" />
+  <img width="600" height="630" alt="Example of automated generated individual result report." src="https://github.com/user-attachments/assets/91ca768a-42e9-43e6-ac2e-12f2d45c1dfb" />
   <br>
   <em><b>Figure 6:</b> Example of automated generated individual result anatomical report (Page 3);</em>
 </p>
 
 <p align="center">
-  <img width="600" height="700" alt="Example of automated generated individual result report." src="https://github.com/user-attachments/assets/0cf5ebcd-71a2-4eb7-8af9-662398943d03" />
+  <img width="600" height="630" alt="Example of automated generated individual result report." src="https://github.com/user-attachments/assets/0cf5ebcd-71a2-4eb7-8af9-662398943d03" />
   <br>
