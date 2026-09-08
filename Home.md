@@ -72,19 +72,19 @@ University of Campinas, Neuroimaging Laboratory<br>
 Example images:<br>
 
 <p align="center">
-  <img width="400" height="540" alt="S²M graphical user interface (GUI)" src="https://github.com/user-attachments/assets/f626fa54-33e4-44ad-90cf-dff1c7fd2f2c" />
+  <img width="400" height="500" alt="S²M graphical user interface (GUI)" src="https://github.com/user-attachments/assets/f626fa54-33e4-44ad-90cf-dff1c7fd2f2c" />
  <br>
   <em><b>Figure 1:</b> S²M graphical user interface (GUI).</em>
 </p>
 
 <p align="center">
-  <img width="1200" height="550" alt="Example resut for focal cortical dysplasia (blue maps: drawn ROI; hot-scaled map: S²M result)" src="https://github.com/user-attachments/assets/ff6d6254-de1f-4cc4-8153-b31c44873a61" />
+  <img width="1200" height="500" alt="Example resut for focal cortical dysplasia (blue maps: drawn ROI; hot-scaled map: S²M result)" src="https://github.com/user-attachments/assets/ff6d6254-de1f-4cc4-8153-b31c44873a61" />
   <br>
   <em><b>Figure 2:</b> Example resut for focal cortical dysplasia (blue maps: drawn ROI; hot-scaled map: S²M FCD result).</em>
 </p>
 
 <p align="center">
-  <img width="1344" height="520" alt="Example resut for Grey Matter Atrophy Study on patient with left mesia temporal lobe epilepsy (hot-scaled map: S²M individual atrophy map)" src="https://github.com/user-attachments/assets/345c3d9f-7292-4230-a3a9-115a0c2a9e19" />
+  <img width="1344" height="500" alt="Example resut for Grey Matter Atrophy Study on patient with left mesia temporal lobe epilepsy (hot-scaled map: S²M individual atrophy map)" src="https://github.com/user-attachments/assets/345c3d9f-7292-4230-a3a9-115a0c2a9e19" />
   <br>
   <em><b>Figure 3:</b> Example resut for Grey Matter Atrophy Study on patient with left mesial temporal lobe epilepsy (hot-scaled map: S²M individual atrophy map).</em>
 </p>
