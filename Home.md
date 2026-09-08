@@ -1,6 +1,6 @@
 
 <p align="center">
- <img width="1278" height="454" alt="s2m_GitH" src="https://github.com/user-attachments/assets/ea6bc36e-7431-4c14-9793-8f39cd168b45" />
+ <img width="1278" height="424" alt="s2m_GitH" src="https://github.com/user-attachments/assets/ea6bc36e-7431-4c14-9793-8f39cd168b45" />
 </p>
 
 
