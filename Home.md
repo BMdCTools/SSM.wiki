@@ -55,13 +55,13 @@ University of Campinas, Neuroimaging Laboratory<br>
 Example images:<br>
 
 <p align="center">
-  <img width="500" height="600" alt="S²M graphical user interface (GUI)" src="https://github.com/user-attachments/assets/f626fa54-33e4-44ad-90cf-dff1c7fd2f2c" />
+  <img width="500" height="580" alt="S²M graphical user interface (GUI)" src="https://github.com/user-attachments/assets/f626fa54-33e4-44ad-90cf-dff1c7fd2f2c" />
  <br>
   <em><b>Figure 1:</b> S²M graphical user interface (GUI).</em>
 </p>
 
 <p align="center">
-  <img width="1200" height="500" alt="Example resut for focal cortical dysplasia (blue maps: drawn ROI; hot-scaled map: S²M result)" src="https://github.com/user-attachments/assets/ff6d6254-de1f-4cc4-8153-b31c44873a61" />
+  <img width="1200" height="480" alt="Example resut for focal cortical dysplasia (blue maps: drawn ROI; hot-scaled map: S²M result)" src="https://github.com/user-attachments/assets/ff6d6254-de1f-4cc4-8153-b31c44873a61" />
   <br>
   <em><b>Figure 2:</b> Example resut for focal cortical dysplasia (blue maps: drawn ROI; hot-scaled map: S²M FCD result).</em>
 </p>
