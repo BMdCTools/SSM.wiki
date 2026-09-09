@@ -52,7 +52,7 @@ Run the S²M. in the MATLAB Command Window: s2m or SSM
 Click on **"Basic Settings"** button, and then in **"Define Reference Database Folder"**:
 
 <p align="center">
-<img width="773" height="516" alt="image" src="https://github.com/user-attachments/assets/14483d78-e77c-454c-9618-f5f8be2d270f" />
+<img width="769" height="516" alt="image" src="https://github.com/user-attachments/assets/30477313-c9aa-4d8c-a2da-17dae9ec0c05" />
 </p>
 
 Define the folder we here all your **Reference Database** files are.
