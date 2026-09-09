@@ -13,7 +13,7 @@ If the code detects that the S²M Standard Database is available, it will automa
 
 After saving the configuration parameters, the S²M GUI will pop-up, as follow:
 
-<img width="1390" height="965" alt="image" src="https://github.com/user-attachments/assets/0e03dd95-cb68-4ac7-b444-64b40e3a6410" />
+<img width="1200" height="800" alt="image" src="https://github.com/user-attachments/assets/0e03dd95-cb68-4ac7-b444-64b40e3a6410" />
 
 The green text in the previous figure indicates all the initial checks that the tool performs at every startup.
 These checks verify, basically:
