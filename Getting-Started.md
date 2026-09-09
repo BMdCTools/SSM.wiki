@@ -44,4 +44,4 @@ And then,
 
 <img width="796" height="435" alt="image" src="https://github.com/user-attachments/assets/94ff9e38-4c3d-45c3-975a-171ac34969c2" />
 
-Done, you are now able to run S²M!
+Done, you are now able to [text](url)
