@@ -29,6 +29,18 @@ A separate run is required for each tissue type and each smoothing kernel.
 
 To run the FCD modality, you will need both the GM and WM **Reference Database** files corresponding to the desired smoothing kernel.
 
+For examples, by running using this setup:
+
+<p align="center">
+<img width="981" height="726" alt="image" src="https://github.com/user-attachments/assets/4398dee3-01bd-4909-ad0c-44c9999c6305" />
+</p>
+
+The resultant files in the indicated folder will be:
+
+<p align="center">
+<img width="644" height="233" alt="image" src="https://github.com/user-attachments/assets/290e24c0-4589-49a2-b5e7-71457953f74c" />
+</p>
+
 After creating your own **Reference Database**, you will need to add it to the S²M Setting:
 
 Run the S²M. in the MATLAB Command Window: s2m or SSM
