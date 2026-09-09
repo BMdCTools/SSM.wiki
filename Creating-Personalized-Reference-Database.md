@@ -53,3 +53,12 @@ Click on **"Basic Settings"** button, and then in **"Define Reference Database F
 </p>
 
 Define the folder we here all your **Reference Database** files are.
+
+Note that, in the example presented in these instructions, the NEW Reference Database contains only gray matter (GM) parameters, with a smoothing kernel of 8 × 8 × 8 mm³, as defined previously.
+After running S²M again, the initial checks will display something similar to:
+
+<p align="center">
+<img width="1416" height="905" alt="image" src="https://github.com/user-attachments/assets/cc50cfcd-efe6-410f-8181-1a8f4ebea165" />
+</p>
+
+Note the orange warning, indicating that the database currently contains data for only the 8 × 8 × 8 mm³ smoothing kernel and is available only for gray matter (GM) analyses.
