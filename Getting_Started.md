@@ -17,8 +17,8 @@ Then,
 
 <img width="614" height="635" alt="image" src="https://github.com/user-attachments/assets/a9f291df-2588-44ec-9cea-22252ba40535" />
 
-Ok, until now, we have downloaded the S²M zipfile, the SPM25 zip file, the CAT zip file and if the case, a sample of the S²M Standard Database.
-You will have a folder like this:
+So far, you should have downloaded the S²M ZIP file, the SPM25 ZIP file, the CAT ZIP file, and, if applicable, a sample of the S²M Standard Database.
+You should now have a folder containing the following files:
 
 <img width="889" height="272" alt="image" src="https://github.com/user-attachments/assets/b5ad757a-6ccf-4ce3-a49f-d3d6f124bf74" />
 
@@ -26,17 +26,17 @@ You will have a folder like this:
 
 <img width="812" height="281" alt="image" src="https://github.com/user-attachments/assets/d368a684-ddcc-4aa3-9d92-a7cf7ddfacd4" />
 
-5 - Now, add the CAT folder to the spm>toolbox folder:
+5 - Now, add the CAT folder to the spm > toolbox folder:
 
 <img width="675" height="688" alt="image" src="https://github.com/user-attachments/assets/2170f11d-f634-4b8c-b731-e34038434f49" />
 
-6 - Now, add the CONTENT of ALL S²M Standard Database folders that you downloaded to the same SSM-1.1>SSM_Enc_DB folder:
+6 - Now, add the CONTENT of ALL S²M Standard Database folders that you downloaded to the same SSM-1.1 > SSM_Enc_DB folder:
 
 <img width="660" height="373" alt="image" src="https://github.com/user-attachments/assets/748b0a8f-babc-4187-83c0-0b761ef8210c" />
 
-No worries if the you need to replace or ignore some duplicate files!
+Don't worry if you are asked to replace or ignore some duplicate files.
 
-7 - Finally, you need to Add both the folders to the Matlab Path:
+7 – Finally, add both folders to the MATLAB Path:
 
 <img width="782" height="406" alt="image" src="https://github.com/user-attachments/assets/2aab2fac-f9f7-4ece-8832-b913b4af7183" />
 
