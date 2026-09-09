@@ -27,7 +27,6 @@ Before running **S²M**, ensure you have the following dependencies installed an
 
 **[S²M Installation](https://github.com/BMdCTools/SSM/wiki/Getting-Started):**<br>
 One of the goals during the S²M development was to ensure easy installation, broad hardware and operating system compatibility, and straightforward usability.<br>
-To install S²M, download the S²M folder and add it to your MATLAB path. You may also need to download the S²M database or follow the instructions to [create your own database](https://github.com/BMdCTools/SSM/wiki/Creating-Personalized-Reference-Database) using your own reference images.<br>
 
 **[Getting Started](https://github.com/BMdCTools/SSM/wiki/Getting-Started):**<br>
 The first step is to install S²M, SPM25 and CAT in the MATLAB path.<br>
