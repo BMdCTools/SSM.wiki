@@ -9,8 +9,9 @@ To create your own Reference Database, you will need:
 To start, type the following command in the MATLAB Command Window: SSM_CreateDatabase
 
 A GUI will then open:
-
+<p align="center">
 <img width="769" height="593" alt="image" src="https://github.com/user-attachments/assets/d68dec70-a882-4c04-965f-5c98a37d4ca7" />
+</p>
 
 Note that you can create a new **Reference Database** from scratch by either adding raw T1-weighted NIfTI files or adding post-processed files that have already been processed by this S²M tool.
 
@@ -28,8 +29,14 @@ After creating your own **Reference Database**, you will need to add it to the S
 
 Run the S²M. in the MATLAB Command Window: s2m or SSM
 
-<img width="773" height="899" alt="image" src="https://github.com/user-attachments/assets/b8d86399-c603-44d9-b88d-1afd3d07925e" />
+<p align="center">
+<img width="600" height="700" alt="image" src="https://github.com/user-attachments/assets/b8d86399-c603-44d9-b88d-1afd3d07925e" />
+</p>
 
-Click on Basic Settings button, and then in "Define Reference Database Folder":
+Click on **"Basic Settings"** button, and then in **"Define Reference Database Folder"**:
 
+<p align="center">
 <img width="773" height="516" alt="image" src="https://github.com/user-attachments/assets/14483d78-e77c-454c-9618-f5f8be2d270f" />
+</p>
+
+Define the folder we here all your **Reference Database** files are.
