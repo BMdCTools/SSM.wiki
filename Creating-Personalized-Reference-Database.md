@@ -58,7 +58,7 @@ Note that, in the example presented in these instructions, the NEW Reference Dat
 After running S²M again, the initial checks will display something similar to:
 
 <p align="center">
-<img width="1000" height="900" alt="image" src="https://github.com/user-attachments/assets/cc50cfcd-efe6-410f-8181-1a8f4ebea165" />
+<img width="900" height="700" alt="image" src="https://github.com/user-attachments/assets/cc50cfcd-efe6-410f-8181-1a8f4ebea165" />
 </p>
 
 Note the orange warning, indicating that the database currently contains data for only the 8 × 8 × 8 mm³ smoothing kernel and is available only for gray matter (GM) analyses.
