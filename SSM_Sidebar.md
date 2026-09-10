@@ -6,3 +6,4 @@
 - [Running S²M for the first time](https://github.com/BMdCTools/SSM/wiki/Running-S%C2%B2M-for-the-first-time)
 - [Gray Matter Modaity](https://github.com/BMdCTools/SSM/wiki/Gray-Matter-Modality)
 - [Blob‐wise Statistical Approach](https://github.com/BMdCTools/SSM/wiki/Blob%E2%80%90wise-Statistical-Approach)
+- [Reference Dataset Subsampling Factor Parameters](https://github.com/BMdCTools/SSM/wiki/Reference-Dataset-Subsampling-Factor-Parameters)
