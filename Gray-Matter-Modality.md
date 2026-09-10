@@ -1,4 +1,6 @@
-Gray Matter Modality
+First, we would like to recommend you to read how the S²M resultant files are organized, and how this can impact your analysis. 
+[Please visit this page](https://github.com/BMdCTools/SSM/wiki/S%C2%B2M-Output-Structure)
+
 
 The first step is to add your subject's T1-weighted image (T1-WI) in NIfTI format.
 
