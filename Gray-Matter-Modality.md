@@ -2,7 +2,7 @@ Gray Matter Modality
 
 The first step is to add your subject's T1-weighted image (T1-WI) in NIfTI format.
 
-See [this page]() for instructions on how to convert DICOM (DICOM/dcm) files to NIfTI using [MRIcroGL](https://github.com/rordenlab/MRIcroGL).
+See [this page](https://github.com/BMdCTools/SSM/wiki/Converting-DICOM-to-NIfTI-format) for instructions on how to convert DICOM (DICOM/dcm) files to NIfTI using [MRIcroGL](https://github.com/rordenlab/MRIcroGL).
 
 <p align="center">
 <img width="500" height="600" alt="image" src="https://github.com/user-attachments/assets/912c9915-554d-4582-b490-618817d1cd98" />
