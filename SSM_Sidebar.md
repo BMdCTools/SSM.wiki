@@ -5,3 +5,4 @@
 - [Creating a Personalized Reference Database](https://github.com/BMdCTools/SSM/wiki/Creating-Personalized-Reference-Database)
 - [Running S²M for the first time](https://github.com/BMdCTools/SSM/wiki/Running-S%C2%B2M-for-the-first-time)
 - [Gray Matter Modaity](https://github.com/BMdCTools/SSM/wiki/Gray-Matter-Modality)
+- [Blob‐wise Statistical Approach](https://github.com/BMdCTools/SSM/wiki/Blob%E2%80%90wise-Statistical-Approach)
