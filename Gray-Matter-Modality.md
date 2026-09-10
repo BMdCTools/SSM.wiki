@@ -13,7 +13,7 @@ See [this page]() for instructions on how to convert DICOM (DICOM/dcm) files to 
 </p>
 
 For this first example, leave the harmonization option unchanged.
-To perform harmonization when processing a single subject, you must first estimate the harmonization parameters by running the corresponding procedure with at least 10 subjects (preferably control subjects). Check the specif instructions and considerations for hamronization procedures
+To perform harmonization when processing a single subject, you must first estimate the harmonization parameters by running the corresponding procedure with at least 10 subjects (preferably control subjects). [Check the specif instructions and considerations for hamronization procedures](https://github.com/BMdCTools/SSM/wiki/Harmonization-Options-and-Procedures)
 
 You can now note two things:
 1 - You are already ready to run S²M using the default settings, without providing any demographic information or applying regression.
