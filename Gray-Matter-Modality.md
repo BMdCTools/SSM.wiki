@@ -62,7 +62,7 @@ The choice of smoothing kernel involves a trade-off between sensitivity and spec
 
 The final panel is the “Statistics and Results Report” panel. Here, you will be able to set the critical parameters for your analysis.
 
-Let us start with the previously mentioned covariates. Simply select whether you want to include age and sex as covariates in your statistical model, thereby accounting for their residual effects.
+Let us start with the previously mentioned "covariates". Simply select whether you want to include age and sex as covariates in your statistical model, thereby accounting for their residual effects.
 
 Note that total intracranial volume (TIV) is a mandatory covariate and will be included automatically.
 
@@ -75,7 +75,7 @@ The next subpanel is “Permutation Test.” Here, we will spend more time discu
 1. **Number of perm. tests**: Here, you will define the number of permutations to be performed to generate the empirical null distribution used by S²M to determine the statistical significance of the observed results.
 In general, a larger number of permutations provides a more precise estimation of the empirical distribution and, consequently, of the statistical thresholds. However, increasing the number of permutations also increases the computational time required for the analysis.
 
-2. **Ref. Dataset subsampling factor**: This option defines a factor that determines the size of the Reference Dataset, in terms of the number of subjects, used in each permutation test.
+2. **Ref. Dataset subsampling factor**: This option defines a factor that determines the size of the Reference Dataset, in terms of the number of subjects, used in each permutation test. This parameters requires some additional consideration and explanation. Please, visit this page.
 
 For example:
 
