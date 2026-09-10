@@ -7,3 +7,4 @@
 - [Gray Matter Modaity](https://github.com/BMdCTools/SSM/wiki/Gray-Matter-Modality)
 - [Blob‐wise Statistical Approach](https://github.com/BMdCTools/SSM/wiki/Blob%E2%80%90wise-Statistical-Approach)
 - [Reference Dataset Subsampling Factor Parameters](https://github.com/BMdCTools/SSM/wiki/Reference-Dataset-Subsampling-Factor-Parameters)
+- [Harmonization Options and Procedures](https://github.com/BMdCTools/SSM/wiki/Harmonization-Options-and-Procedures)
