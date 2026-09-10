@@ -24,7 +24,11 @@ Then,
 
 4 - Download [S²M Database files](https://forms.gle/iUoFJN22A2t2tHyeA)
 
-This step is optional, only if you intend to use the provided S²M normative database instead of creating your own, with your own control images).
+This step is optional and is only necessary if you intend to use the provided S²M Standard Normative Database instead of creating your own database from your own control images.
+
+Note that you can download different normative datasets for gray matter (GM) and white matter (WM), with smoothing kernels ranging from 4 × 4 × 4 mm³ to 12 × 12 × 12 mm³ FWHM.
+The S²M Standard option requires a dataset smoothed with an 8 × 8 × 8 mm³ FWHM kernel. We recommend that new users start by downloading both the GM and WM datasets for this smoothing kernel.
+The choice of smoothing kernel involves a trade-off between sensitivity and specificity. Lower smoothing levels preserve more spatial detail and may increase sensitivity to small focal alterations. However, they also tend to increase intersubject variability, which can result in more false-positive detections due to natural anatomical variability, noise, and subtle imaging artifacts. Conversely, higher smoothing levels reduce spatial variability and noise but may decrease sensitivity to small or spatially restricted abnormalities.
 
 <p align="center">  
 <img width="614" height="635" alt="image" src="https://github.com/user-attachments/assets/a9f291df-2588-44ec-9cea-22252ba40535" />
