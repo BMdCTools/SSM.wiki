@@ -29,7 +29,7 @@ For example:
 
 A pattern such as %n_%t_%p would result in a filename such as:
 
-Jose Silva_191805111245_T13D.nii
+Richard_Phillips_Feynman_19180511163913_T13D.nii
 
 You can modify the other conversion options according to your needs. However, for use with S²M, you should generate a simple, uncompressed NIfTI file (.nii) without a BIDS sidecar file.
 
