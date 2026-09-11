@@ -23,7 +23,12 @@ GM Modality: GM_Morph-SK8-Harm_2606091100
 
 WM Modality: WM_Morph-SK8-Harm_2606091100
 
-The "mri" folder will keep all NIfTI files derived from the loaded images:
+The **"mri"** folder will keep all NIfTI files derived from the loaded images:
+
+<p align="center">
+<img width="700" height="130" alt="image" src="https://github.com/user-attachments/assets/3cd4407b-1b45-4444-9791-dd8ec1bd69d5" />
+</p>
+
 1. Normalized T1WI: prefix wm
 2. Deformation field: prefix y_
 3. Normalized gray matter map: prefix mwp1
