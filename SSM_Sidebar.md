@@ -8,7 +8,7 @@
 - [S²M Output Structure (Genereal)](https://github.com/BMdCTools/SSM/wiki/Genereal-S%C2%B2M-Output-Structure)
 - [S²M Output Structure (GM Modality)]()
 - [S²M Output Structure (WM Modality)]()
-- [S²M Output Structure (FCD Modality)]()
+- [S²M Output Structure (FCD Modality)](https://github.com/BMdCTools/SSM/wiki/S%C2%B2M-Output-Structure-(FCD-Modality))
 - [Converting DICOM to NIfTI format](https://github.com/BMdCTools/SSM/wiki/Converting-DICOM-to-NIfTI-format)
 - [Blob‐wise Statistical Approach](https://github.com/BMdCTools/SSM/wiki/Blob%E2%80%90wise-Statistical-Approach)
 - [S²M Output Structure](https://github.com/BMdCTools/SSM/wiki/S%C2%B2M-Output-Structure)
