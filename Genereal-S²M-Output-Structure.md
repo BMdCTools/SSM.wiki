@@ -42,3 +42,9 @@ The **"mri"** folder will keep all NIfTI files derived from the loaded images:
 11. FLAIR biased smoothed normalized white matter map: prefix fs8mwp2 (if FCD modality with FLAIR images loaded)
 12. Harmonized FLAIR biased smoothed normalized gray matter map: prefix hfs8mwp1 (if FCD modality with FLAIR images loaded and harmonization procedures)
 13. FLAIR biased smoothed normalized white matter map: prefix hfs8mwp2 (if FCD modality with FLAIR images loaded and harmonization procedures)
+
+The **"label"** folder will generally be empty.
+
+The **"report"** folder will generally contain three files:
+A .mat file containing a MATLAB structure with all parameters used during processing, including the resulting quality parameters for the image.
+The same information will also be stored in .xml and .txt files.
