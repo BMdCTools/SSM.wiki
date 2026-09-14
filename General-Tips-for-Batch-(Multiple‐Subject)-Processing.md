@@ -80,3 +80,26 @@ Using calming green text, S²M will reinforce your good decisions in the main GU
 <img width="700" height="186" alt="image" src="https://github.com/user-attachments/assets/126c3613-22b3-4e92-8cfa-dcb049c3cb77" />
 </p>
 
+Besides defining age and sex through the GUI, for multiple loaded cases, age and sex must be defined by loading specific files:
+
+**For age**: a tabulated file (.xls, .xlsx, .txt, or .csv) containing a column vector with the age of each subject, in the same order as the loaded images. You can use the "Check Subject Order..." button in the same panel to double-check this order.
+
+**For sex**: a tabulated file (.xls, .xlsx, .txt, or .csv) containing a binary column vector, with:
+* 0 for female
+* 1 for male
+
+You can use the "Check Subject Order..." button in the same panel to double-check this order.
+
+<p align="center">
+<img width="767" height="117" alt="image" src="https://github.com/user-attachments/assets/fdfdf76d-45ec-47a7-abd4-db6c91c614ba" />
+</p>
+
+The next major difference when processing in batch is the enabling of the "Individualized Settings Panel". This panel was designed to enable the automatic selection of a case-centered Reference Dataset. If you decide to use this feature, instead of defining a fixed interval of minimum and maximum ages or a fixed sex criterion for the Reference Dataset used, you will define a relative age range, e.g., ±10 years, and specify whether only Reference Dataset controls of the same sex should be included or whether both sexes should be included.
+The algorithm will automatically and dynamically create individualized Reference Datasets based on the defined age range and sex criteria, using the loaded Age and Sex lists.
+
+<p align="center">
+<img width="700" height="95" alt="image" src="https://github.com/user-attachments/assets/f6e36fc9-e28e-461c-85ce-4429fc517a46" />
+</p>
+
+You can note the subpanel **"Ref. dataset: gap-filling option"**. Here a brief explanation of what it means:
+
