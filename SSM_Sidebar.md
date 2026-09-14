@@ -11,6 +11,5 @@
 - [S²M Output Structure (FCD Modality)](https://github.com/BMdCTools/SSM/wiki/S%C2%B2M-Output-Structure-(FCD-Modality))
 - [Converting DICOM to NIfTI format](https://github.com/BMdCTools/SSM/wiki/Converting-DICOM-to-NIfTI-format)
 - [Blob‐wise Statistical Approach](https://github.com/BMdCTools/SSM/wiki/Blob%E2%80%90wise-Statistical-Approach)
-- [S²M Output Structure](https://github.com/BMdCTools/SSM/wiki/S%C2%B2M-Output-Structure)
 - [Reference Dataset Subsampling Factor Parameters](https://github.com/BMdCTools/SSM/wiki/Reference-Dataset-Subsampling-Factor-Parameters)
 - [Harmonization Options and Procedures](https://github.com/BMdCTools/SSM/wiki/Harmonization-Options-and-Procedures)
