@@ -1,7 +1,6 @@
 First, we would like to recommend you to read how the S²M resultant files are organized, and how this can impact your analysis. 
 [Please visit this page](https://github.com/BMdCTools/SSM/wiki/S%C2%B2M-Output-Structure)
 
-
 The first step is to add your subject's T1-weighted image (T1-WI) in NIfTI format.
 
 See [this page](https://github.com/BMdCTools/SSM/wiki/Converting-DICOM-to-NIfTI-format) for instructions on how to convert DICOM (DICOM/dcm) files to NIfTI using [MRIcroGL](https://github.com/rordenlab/MRIcroGL).
