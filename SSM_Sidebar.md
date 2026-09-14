@@ -10,7 +10,7 @@
 - [Gray Matter Modality](https://github.com/BMdCTools/SSM/wiki/Gray-Matter-Modality)
 - [White Matter Modality Modality(https://github.com/BMdCTools/SSM/wiki/White-Matter-Modality)
 - [Focal Cortical Dysplasia Modality](https://github.com/BMdCTools/SSM/wiki/Focal-Cortical-Dysplasia-Modality)
-- [General Tips for Batch (Multiple-Subject) Processing ()
+- [General Tips for Batch (Multiple-Subject) Processing (https://github.com/BMdCTools/SSM/wiki/General-Tips-for-Batch-(Multiple%E2%80%90Subject)-Processing)
 
 ### Results
 - [S²M Output Structure (Genereal)](https://github.com/BMdCTools/SSM/wiki/Genereal-S%C2%B2M-Output-Structure)
