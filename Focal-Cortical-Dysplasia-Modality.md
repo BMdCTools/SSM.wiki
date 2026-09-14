@@ -6,23 +6,29 @@ The first step is to add your subject's T1-weighted image (T1-WI) in NIfTI forma
 See [this page](https://github.com/BMdCTools/SSM/wiki/Converting-DICOM-to-NIfTI-format) for instructions on how to convert DICOM (DICOM/dcm) files to NIfTI using [MRIcroGL](https://github.com/rordenlab/MRIcroGL).
 
 <p align="center">
-<img width="500" height="600" alt="image" src="https://github.com/user-attachments/assets/912c9915-554d-4582-b490-618817d1cd98" />
+<img width="600" height="710" alt="image" src="https://github.com/user-attachments/assets/506ae9b8-d8fe-480f-80da-a861726fac3d" />
 </p>
 
 <p align="center">
-<img width="500" height="150" alt="image" src="https://github.com/user-attachments/assets/c085f3d2-56ef-4918-b5ef-d4d36c74029b" />
+<img width="600" height="100" alt="image" src="https://github.com/user-attachments/assets/a66dc811-5170-40f3-a47f-e5b5833bdf78" />
 </p>
-
-For this first example, leave the harmonization option unchanged.
-To perform harmonization when processing a single subject, you must first estimate the harmonization parameters by running the corresponding procedure with at least 10 subjects (preferably control subjects). [Check the specif instructions and considerations for hamronization procedures](https://github.com/BMdCTools/SSM/wiki/Harmonization-Options-and-Procedures)
 
 You can now note two things:
-1 - You are already ready to run S²M using the default settings, without providing any demographic information or applying regression.
+1. You are already ready to run S²M using the default settings, without providing any demographic information or applying regression.
+2. The "Single Case" panel is enabled for defining the case's age and sex, which can be used for subsequent corrections. By entering this information, the Age covariate and Sex covariate options will become available and will be automatically selected:
 
-2 - The "Single Case" panel is enabled for defining the case's age and sex, which can be used for subsequent corrections. By entering this information, the Age covariate and Sex covariate options will become available and will be automatically selected:
+In this example, we will add an optional FLAIR image. 
 
 <p align="center">
-<img width="500" height="600" alt="image" src="https://github.com/user-attachments/assets/8c9c090c-d919-4053-87c2-64ebe9c51d1f" />
+<img width="600" height="180" alt="image" src="https://github.com/user-attachments/assets/17ba4107-a29d-471b-adb6-d47c4b5c6532" />
+</p>
+
+FLAIR images can improve the detectability of FCDs, but generally require harmonization, at least using Harmonization Option 3 ("Use S²M native FLAIR bias param..."). The best approach, as always, is to estimate your own parameters from your own images (preferably from control subjects). For more details on how S²M uses FLAIR images for FCD investigation, please [visit the the dedicated wikipage]().
+
+And for more information about the harmonization options, please [check the specif instructions and considerations for hamronization procedures](https://github.com/BMdCTools/SSM/wiki/Harmonization-Options-and-Procedures)
+
+<p align="center">
+<img width="600" height="180" alt="image" src="https://github.com/user-attachments/assets/ed00b802-76ed-4818-a09f-d33f87a99187" />
 </p>
 
 When analyzing a single case, only the Fixed Setting option will be available. This option allows you to define the demographic parameters used to select the subjects from the Reference Dataset for your analysis.
