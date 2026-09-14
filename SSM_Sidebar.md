@@ -8,6 +8,7 @@
 
 ### Analysis
 - [Gray Matter Modality](https://github.com/BMdCTools/SSM/wiki/Gray-Matter-Modality)
+- [Focal Cortical Dysplasia Modality](https://github.com/BMdCTools/SSM/wiki/Focal-Cortical-Dysplasia-Modality)
 
 ### Results
 - [S²M Output Structure (Genereal)](https://github.com/BMdCTools/SSM/wiki/Genereal-S%C2%B2M-Output-Structure)
