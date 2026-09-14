@@ -48,3 +48,9 @@ The **"label"** folder will generally be empty.
 The **"report"** folder will generally contain three files:
 A .mat file containing a MATLAB structure with all parameters used during processing, including the resulting quality parameters for the image.
 The same information will also be stored in .xml and .txt files.
+
+**To modality specific output files, please visit**:
+
+* For [**Gray Matter Modality**](https://github.com/BMdCTools/SSM/wiki/Genereal-S%C2%B2M-Output-Structure)
+* For [**White Matter Modality**]()
+* For [**Focal Cortical Dysplasia Modality**](https://github.com/BMdCTools/SSM/wiki/S%C2%B2M-Output-Structure-(FCD-Modality))
