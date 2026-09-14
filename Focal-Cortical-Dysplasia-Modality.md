@@ -23,7 +23,7 @@ In this example, we will add an optional FLAIR image.
 <img width="600" height="180" alt="image" src="https://github.com/user-attachments/assets/17ba4107-a29d-471b-adb6-d47c4b5c6532" />
 </p>
 
-FLAIR images can improve the detectability of FCDs, but generally require harmonization, at least using Harmonization Option 3 ("Use S²M native FLAIR bias param..."). The best approach, as always, is to estimate your own parameters from your own images (preferably from control subjects). For more details on how S²M uses FLAIR images for FCD investigation, please [visit the the dedicated wikipage]().
+FLAIR images can improve the detectability of FCDs, but generally require harmonization, at least using Harmonization Option 3 ("Use S²M native FLAIR bias param..."). The best approach, as always, is to estimate your own parameters from your own images (preferably from control subjects). For more details on how S²M uses FLAIR images for FCD investigation, please [visit the the dedicated wikipage](https://github.com/BMdCTools/SSM/wiki/How-FLAIR-Images-are-Considered).
 
 And for more information about the harmonization options, please [check the specif instructions and considerations for hamronization procedures](https://github.com/BMdCTools/SSM/wiki/Harmonization-Options-and-Procedures)
 
