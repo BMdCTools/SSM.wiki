@@ -1,7 +1,7 @@
 Before starting here, we recommend that you read the instructions for single-subject analysis of your modality of interest:
 
 * [Gray Matter Modality](https://github.com/BMdCTools/SSM/wiki/Gray-Matter-Modality)
-* [White Matter Modality Modality](https://github.com/BMdCTools/SSM/wiki/White-Matter-Modality)
+* [White Matter Modality](https://github.com/BMdCTools/SSM/wiki/White-Matter-Modality)
 * [Focal Cortical Dysplasia Modality](https://github.com/BMdCTools/SSM/wiki/Focal-Cortical-Dysplasia-Modality)
 
 Although S²M is designed to provide individual results and reports, it also supports batch processing, allowing multiple input data to be loaded and analyzed at the same time.
@@ -9,7 +9,7 @@ Again, the results will remain individual, but loading multiple images at once e
 
 **As an example, we will use the most complex case possible: the focal cortical dysplasia (FCD) Modality, including FLAIR images and a personalized harmonization procedure.**
 
-Images from the same center, scanner, and protocol from 89 subjects will be included:
+Images from 89 subjects acquired at the same center, using the same scanner and protocol, will be included:
 
 <p align="center">
 <img width="700" height="800" alt="image" src="https://github.com/user-attachments/assets/468475cd-a0b0-40ae-a088-5d667e982962" />
@@ -27,12 +27,12 @@ For this sample, T1-WI and FLAIR images from 89 subjects were loaded.
 
 This sample comprises healthy controls and patients with epilepsy undergoing investigations for FCD. Note that FCD lesions are extremely heterogeneous and idiosyncratic. Their patterns vary in contrast, shape, size, and location, so there is no consistent overlap of lesions across subjects. 
 
-And what does this mean, or WHY we saying all this?
+And what does this mean, or WHY are we saying all this?
 
 The harmonization procedure minimizes batch differences, and this is genuinely what we want. However, if your loaded sample contains a pathological feature that is consistently present across subjects, the harmonization procedure may suppress this pattern as if it were a batch-related bias, similar to what it would do with scanner-, coil-, or protocol-specific signatures. [Check this page](https://github.com/BMdCTools/SSM/wiki/Harmonization-Options-and-Procedures) for more details on S²M Harm. options.
 For FCD, as mentioned, the patterns are expected to vary considerably among subjects. However, even in these cases, the best practice for batch harmonization is to include healthy controls, either within the same batch or during a separate preprocessing run.
 
-This example sample have images from 54 healthy controls subjects and from 35 patients. Our idea is to perform the harmonization to the whole sample but estimating the parameters only based on the loaded CONTROLS subjects. 
+This sample contains images from 54 healthy controls and 35 patients. Our idea is to perform the harmonization to the whole sample but estimating the parameters only based on the loaded CONTROLS subjects. 
 
 1. Click on the **"Harmonize with the S²M ref. dataset"** checkbox
 
