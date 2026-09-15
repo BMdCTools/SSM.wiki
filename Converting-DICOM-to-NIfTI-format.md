@@ -1,8 +1,8 @@
-Esiest and more reliable way to convert your DICOMfiles do NIfTI is using the Chris Rorden's [MRIcroGL](https://github.com/rordenlab/MRIcroGL).
+The easiest and most reliable way to convert DICOM files to NIfTI is to use Chris Rorden's [MRIcroGL](https://github.com/rordenlab/MRIcroGL).
 
 Download the software and install. 
 
-Lunch MRIcroGL:
+Launch MRIcroGL:
 
 <p align="center">
 <img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/b79c824a-d70a-4992-aff6-577a4bfeac2c" />
