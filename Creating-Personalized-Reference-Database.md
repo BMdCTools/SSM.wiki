@@ -3,9 +3,8 @@ This dataset, however, is representative of a Brazilian population, with all ima
 
 To create your own Reference Database, you will need:
 1. T1-weighted images. Recommended: high-quality, isotropic, 3D acquisitions with a voxel size of approximately 1 × 1 × 1 mm³ (±0.1 mm).
-2. A vector file (.txt, .csv, .xls, or .xlsx) containing the subjects' ages as integer values, with the subjects organized by rows
-3. A vector file (.txt, .csv, .xls, or .xlsx) containing the subjects' sex, encoded as integer values: 0 = female, 1 = male, with the subjects organized by rows
-
+2. A file (.txt, .csv, .xls, or .xlsx) with a column vector containing the subjects' ages as integer values.
+3. A file (.txt, .csv, .xls, or .xlsx) with a column vector containing the subjects' sex, encoded as integer values: 0 = female, 1 = male.
 To start, type the following command in the MATLAB Command Window: SSM_CreateDatabase
 
 A GUI will then open:
