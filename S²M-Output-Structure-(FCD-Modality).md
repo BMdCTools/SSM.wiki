@@ -16,9 +16,9 @@ Inside the example folder "FCD_Morph-SK8-Fla-Harm_2606091100":
 * A text file containing some test information, such as statistical thresholds, Reference Dataset choices, etc.: Demographic_Description_FR_18y-64y.txt
 * A report file containing testing information, statistical thresholds, slice-view images, and anatomical descriptions of the results in HTML and PDF format: FinalReport.
 * A text file containing a raw anatomical description of the thresholded results: sub-00001_acq-iso08_T1w_AAL_FCD_map_Zsc3.7_ClustSz25vx_s8.txt
-* Native/subject-space UNthresholded FCD interaction map in compressed NIfTI format: Native_sub-00001_acq-iso08_T1w_Interactional_Zmap_s8.nii.gz
+* Native/subject-space UNthresholded FCD interactional map in compressed NIfTI format: Native_sub-00001_acq-iso08_T1w_Interactional_Zmap_s8.nii.gz
 * Native/subject-space THresholded FCD map with suggestive FCD regions in compressed NIfTI format: Native_sub-00001_acq-iso08_T1w_FCD_map_Zsc3.7_ClustSz25vx_s8.nii.gz. Note that the filename explicitly contains the statistical threshold (Zsc3.7), extent threshold (ClustSz25vx), and smoothing kernel size (s8).
-* Normalized (MNI-152) UNthresholded FCD interaction map in compressed NIfTI format: sub-00001_acq-iso08_T1w_Interactional_Zmap_s8.nii.gz
+* Normalized (MNI-152) UNthresholded FCD interactional map in compressed NIfTI format: sub-00001_acq-iso08_T1w_Interactional_Zmap_s8.nii.gz
 * Normalized (MNI-152) THresholded FCD map with suggestive FCD regions in compressed NIfTI format: sub-00001_acq-iso08_T1w_FCD_map_Zsc3.7_ClustSz25vx_s8.nii.gz. Note that the filename explicitly contains the statistical threshold (Zsc3.7), extent threshold (ClustSz25vx), and smoothing kernel size (s8).
 * Slice-view PNG images for the THresholded and UNthresholded maps.
 
