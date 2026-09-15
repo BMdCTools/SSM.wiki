@@ -13,7 +13,7 @@
 - [General Tips for Batch (Multiple-Subject) Processing](https://github.com/BMdCTools/SSM/wiki/General-Tips-for-Batch-(Multiple%E2%80%90Subject)-Processing)
 
 ### Results
-- [S²M Output Structure (General)](https://github.com/BMdCTools/SSM/wiki/Genereal-S%C2%B2M-Output-Structure)
+- [S²M Output Structure (General)](https://github.com/BMdCTools/SSM/wiki/General-S%C2%B2M-Output-Structure)
 - [S²M Output Structure (GM Modality)]()
 - [S²M Output Structure (WM Modality)]()
 - [S²M Output Structure (FCD Modality)](https://github.com/BMdCTools/SSM/wiki/S%C2%B2M-Output-Structure-(FCD-Modality))
