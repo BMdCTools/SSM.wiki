@@ -14,12 +14,12 @@ See [this page](https://github.com/BMdCTools/SSM/wiki/Converting-DICOM-to-NIfTI-
 </p>
 
 For this first example, leave the harmonization option unchanged.
-To perform harmonization when processing a single subject, you must first estimate the harmonization parameters by running the corresponding procedure with at least 10 subjects (preferably control subjects). [Check the specif instructions and considerations for hamronization procedures](https://github.com/BMdCTools/SSM/wiki/Harmonization-Options-and-Procedures)
+To perform harmonization when processing a single subject, you must first estimate the harmonization parameters by running the corresponding procedure with at least 10 subjects (preferably control subjects). [Check the specific instructions and considerations for harmonization procedures](https://github.com/BMdCTools/SSM/wiki/Harmonization-Options-and-Procedures)
 
 You can now note two things:
-1 - You are already ready to run S²M using the default settings, without providing any demographic information or applying regression.
+1. S²M is already ready to run S²M using the default settings, without providing any demographic information or applying regression.
 
-2 - The "Single Case" panel is enabled for defining the case's age and sex, which can be used for subsequent corrections. By entering this information, the Age covariate and Sex covariate options will become available and will be automatically selected:
+2. The "Single Case" panel is enabled for defining the case's age and sex, which can be used for subsequent corrections. By entering this information, the Age covariate and Sex covariate options will become available and will be automatically selected:
 
 <p align="center">
 <img width="500" height="600" alt="image" src="https://github.com/user-attachments/assets/8c9c090c-d919-4053-87c2-64ebe9c51d1f" />
