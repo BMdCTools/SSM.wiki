@@ -1,4 +1,4 @@
-First, we would like to recommend you to read how the S²M resultant files are organized, and how this can impact your analysis. 
+First, we recommend that you read how the S²M resultant files are organized, and how this can impact your analysis. 
 [Please visit this page](https://github.com/BMdCTools/SSM/wiki/S%C2%B2M-Output-Structure)
 
 The first step is to add your subject's T1-weighted image (T1-WI) in NIfTI format.
@@ -14,7 +14,7 @@ See [this page](https://github.com/BMdCTools/SSM/wiki/Converting-DICOM-to-NIfTI-
 </p>
 
 You can now note two things:
-1. You are already ready to run S²M using the default settings, without providing any demographic information or applying regression.
+1. S²M is already ready to run using the default settings, without providing any demographic information or applying regression.
 2. The "Single Case" panel is enabled for defining the case's age and sex, which can be used for subsequent corrections. By entering this information, the Age covariate and Sex covariate options will become available and will be automatically selected:
 
 In this example, we will add an optional FLAIR image. 
