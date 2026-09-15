@@ -4,4 +4,4 @@ The S²M Reference Database does not currently support multimodal data. To addre
 
 <img width="1200" height="450" alt="image" src="https://github.com/user-attachments/assets/2542fcde-9a7a-4d34-9e77-22c9f8bc0c38" />
 
-In the image above, the green circle indicates the FCD lesion. We can note that, in the left panel, the introduction of the FLAIR image biased the resulting map, highlighting and increasing the area suggestive of FCD compared with the right panel (without FLAIR).
+In the image above, the green circle indicates the FCD lesion. We can note that, in the left panel, the introduction of the FLAIR image influenced the resulting map, highlighting and increasing the area suggestive of FCD compared with the right panel (without FLAIR).
