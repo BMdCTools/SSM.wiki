@@ -1,4 +1,4 @@
-**The first step is to install S²M, SPM25 and CAT in the MATLAB path**
+**The first step is to install S²M, SPM25 and CAT by adding them to the MATLAB path library**
 
 1 - Download [S²M](https://github.com/BMdCTools/SSM/archive/refs/heads/v1.1.zip)
 
@@ -10,13 +10,11 @@
 
 3 - Download [CAT](https://neuro-jena.github.io/cat/)
 
-For this version of S²M we recommend the CAT Version [3347](https://dbm.neuro.uni-jena.de/cat12/?C=M;O=D) (CAT26.0.rc4)
+For this version of S²M, we recommend CAT Version [3347](https://dbm.neuro.uni-jena.de/cat12/?C=M;O=D) (CAT26.0.rc4)
 
 <p align="center">    
 <img width="1300" height="350" alt="Cat_Inst1" src="https://github.com/user-attachments/assets/33ccb286-f56d-4e8f-b566-c4e10cef6bed" />
 </p>
-
-Then,
 
 <p align="center">    
 <img width="633" height="240" alt="Cat_Inst2" src="https://github.com/user-attachments/assets/75babd7c-f0cc-4ce8-bea8-db3cbb6903d3" />
