@@ -125,6 +125,6 @@ The "Ref. Dataset: gap-filling option" controls how S²M will behave in these an
 <img width="255" height="93" alt="image" src="https://github.com/user-attachments/assets/2406c103-3266-43c5-9e71-a1e6b65b4017" />
 </p>
 
-With the standard **"Constant sample size"** option, the S²M algorithm will automatically expand the age criteria until reaching the ideal sample size (84 subjects, in our example). This means that, when defining an age criterion of ±10 years, if a case is 18 years old, S²M will expand the Reference Dataset from 18 to 38 years, ensuring 84 subjects in the final normative Reference Dataset. The same type of expansion would be performed if **"Same-sex controls only"** is checked.
+With the standard **"Constant sample size"** option, the S²M algorithm will automatically expand the age criteria until reaching the target sample size (84 subjects, in our example). This means that, when defining an age criterion of ±10 years, if a case is 18 years old, S²M will expand the Reference Dataset from 18 to 38 years, ensuring 84 subjects in the final normative Reference Dataset. The same type of expansion would be performed if **"Same-sex controls only"** is checked.
 
 On the other hand, by checking the **"Follow the defined rules"** option, S²M will ignore sample size imbalances and simply follow your defined rules, without expanding the age criteria to fill gaps caused by limitations in the database's age or sex distribution/range.
