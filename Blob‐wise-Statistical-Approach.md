@@ -5,7 +5,7 @@ The blob radius is defined as half of the FWHM of the smoothing kernel. Consider
 <img width="250" height="100" alt="image" src="https://github.com/user-attachments/assets/aa3cd54e-9ec3-4850-b92e-4903463c8f04" />
 </p>
 
-where ($\sigma$) is the Gaussian kernel standard deviation. And also considering (After some basic but magical arithmetic...):
+where ($\sigma$) is the Gaussian kernel standard deviation. And also considering (After some algebra...):
 
 <p align="center">
 <img width="500" height="100" alt="image" src="https://github.com/user-attachments/assets/3ca68a61-2cb2-4e5b-84e0-ce4ba1f28db0" />
