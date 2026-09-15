@@ -29,7 +29,7 @@ This sample comprises healthy controls and patients with epilepsy undergoing inv
 
 And what does this mean, or WHY we saying all this?
 
-The harmonization procedure minimizes batch differences, and this is genuinely what we want. However, if your loaded sample contains a pathological feature that is consistently present across subjects, the harmonization procedure may suppress this pattern as if it were a batch-related bias, similar to what it would do with scanner-, coil-, or protocol-specific signatures.
+The harmonization procedure minimizes batch differences, and this is genuinely what we want. However, if your loaded sample contains a pathological feature that is consistently present across subjects, the harmonization procedure may suppress this pattern as if it were a batch-related bias, similar to what it would do with scanner-, coil-, or protocol-specific signatures. [Check this page](https://github.com/BMdCTools/SSM/wiki/Harmonization-Options-and-Procedures) for more details on S²M Harm. options.
 For FCD, as mentioned, the patterns are expected to vary considerably among subjects. However, even in these cases, the best practice for batch harmonization is to include healthy controls, either within the same batch or during a separate preprocessing run.
 
 This example sample have images from 54 healthy controls subjects and from 35 patients. Our idea is to perform the harmonization to the whole sample but estimating the parameters only based on the loaded CONTROLS subjects. 
