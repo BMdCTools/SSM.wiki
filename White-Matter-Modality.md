@@ -1,4 +1,4 @@
-First, we would like to recommend you to read how the S²M resultant files are organized, and how this can impact your analysis. 
+First, we would like to recommend you to read how the S²M resulting files are organized, and how this can impact your analysis. 
 [Please visit this page](https://github.com/BMdCTools/SSM/wiki/S%C2%B2M-Output-Structure)
 
 The first step is to add your subject's T1-weighted image (T1-WI) in NIfTI format.
@@ -14,7 +14,7 @@ See [this page](https://github.com/BMdCTools/SSM/wiki/Converting-DICOM-to-NIfTI-
 </p>
 
 For this first example, leave the harmonization option unchanged.
-To perform harmonization when processing a single subject, you must first estimate the harmonization parameters by running the corresponding procedure with at least 10 subjects (preferably control subjects). [Check the specif instructions and considerations for hamronization procedures](https://github.com/BMdCTools/SSM/wiki/Harmonization-Options-and-Procedures)
+To perform harmonization when processing a single subject, you must first estimate the harmonization parameters by running the corresponding procedure with at least 10 subjects (preferably control subjects). [Check the specific instructions and considerations for harmonization procedures](https://github.com/BMdCTools/SSM/wiki/Harmonization-Options-and-Procedures)
 
 You can now note two things:
 1 - You are already ready to run S²M using the default settings, without providing any demographic information or applying regression.
