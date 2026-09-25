@@ -26,3 +26,6 @@
 - [Blob‐wise Statistical Approach](https://github.com/BMdCTools/SSM/wiki/Blob%E2%80%90wise-Statistical-Approach)
 - [Reference Dataset Subsampling Factor Parameters](https://github.com/BMdCTools/SSM/wiki/Reference-Dataset-Subsampling-Factor-Parameters)
 - [Harmonization Options and Procedures](https://github.com/BMdCTools/SSM/wiki/Harmonization-Options-and-Procedures)
+
+### How to Cite S²M
+- [How to cite](https://github.com/BMdCTools/SSM/wiki/How-to-Cite)
