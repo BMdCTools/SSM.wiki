@@ -10,15 +10,12 @@
 
 3 - Download [CAT](https://neuro-jena.github.io/cat/)
 
-For this version of S²M, we recommend CAT Version [3347](https://dbm.neuro.uni-jena.de/cat12/?C=M;O=D) (CAT26.0.rc4)
+For this version of S²M, we recommend CAT Version [3347](https://github.com/ChristianGaser/cat12/releases/tag/26.0.rc4) (CAT26.0.rc4)
 
 <p align="center">    
-<img width="1300" height="350" alt="Cat_Inst1" src="https://github.com/user-attachments/assets/33ccb286-f56d-4e8f-b566-c4e10cef6bed" />
+<img width="1224" height="627" alt="image" src="https://github.com/user-attachments/assets/a187308d-e8e8-482d-a3de-28eb956e88fc" />
 </p>
 
-<p align="center">    
-<img width="633" height="240" alt="Cat_Inst2" src="https://github.com/user-attachments/assets/75babd7c-f0cc-4ce8-bea8-db3cbb6903d3" />
-</p>
 
 4 - Download [S²M Database files](https://forms.gle/iUoFJN22A2t2tHyeA)
 
