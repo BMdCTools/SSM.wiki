@@ -2,7 +2,7 @@
 
 1 - Download [S²M](https://github.com/BMdCTools/SSM/archive/refs/heads/v1.1.zip)
 
-2 - Download [SPM](https://www.fil.ion.ucl.ac.uk/spm/);
+2 - Download [SPM](https://github.com/spm/spm/releases/);
 
 <p align="center">
 <img width="1000" height="400" alt="Spm_Inst" src="https://github.com/user-attachments/assets/b799c27d-d648-4ceb-a04d-4f27fd731221" />
